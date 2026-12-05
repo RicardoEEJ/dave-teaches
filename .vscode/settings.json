@@ -1,6 +1,8 @@
 {
     // Shift+Enter sends the selected code (or the current line) to the Jupyter Interactive Window
     "jupyter.interactiveWindow.textEditor.executeSelection": true,
+    // Start the Interactive Window kernel in the project root so `import app...` works
+    "jupyter.notebookFileRoot": "${workspaceFolder}",
     "python.defaultInterpreterPath": "C:\\Users\\Nitropc\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
     "json.schemaDownload.trustedDomains": {
         "https://supabase.com/schemas/": true
